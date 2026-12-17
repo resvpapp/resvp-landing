@@ -187,6 +187,8 @@ h1 {
   min-height: clamp(540px, 67vw, 760px);
   justify-self: center;
   isolation: isolate;
+  overflow: clip;
+  overflow-clip-margin: 12px;
 }
 
 .device-stage::before {
@@ -196,7 +198,7 @@ h1 {
 .iphone {
   position: absolute;
   margin: 0;
-  aspect-ratio: 962 / 1978;
+  aspect-ratio: 722 / 1492;
   border-radius: 11.2% / 5.2%;
 }
 
@@ -231,9 +233,10 @@ h1 {
 
 .iphone__render {
   position: absolute;
-  top: -2.05%;
-  left: -4.2%;
-  width: 120.95%;
+  /* The 1080 x 1920 exports share a 722 x 1492 frame at (179, 214). */
+  top: calc(-100% * 214 / 1492);
+  left: calc(-100% * 179 / 722);
+  width: calc(100% * 1080 / 722);
   max-width: none;
   height: auto;
   pointer-events: none;
@@ -241,7 +244,7 @@ h1 {
 }
 
 .iphone--front {
-  left: 2%;
+  left: 1%;
   bottom: 0;
   z-index: 2;
   width: clamp(250px, 29vw, 342px);
@@ -249,12 +252,11 @@ h1 {
 }
 
 .iphone--rear {
-  right: 2%;
+  right: 1%;
   bottom: 5.5%;
   z-index: 1;
   width: clamp(238px, 27.4vw, 324px);
   opacity: 1;
-  filter: saturate(0.96) brightness(0.93);
   transform: none;
 }
 
@@ -483,17 +485,16 @@ h1 {
   .device-stage {
     min-height: clamp(500px, 126vw, 680px);
     margin: 11px 0 96px;
-    overflow: visible;
   }
 
   .iphone--front {
-    left: 0;
+    left: clamp(0px, 50% - 280px, 34px);
     width: clamp(214px, 58vw, 318px);
     transform: none;
   }
 
   .iphone--rear {
-    right: 0;
+    right: clamp(0px, 50% - 280px, 34px);
     bottom: 8%;
     width: clamp(208px, 56vw, 298px);
     transform: none;
