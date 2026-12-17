@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Page Not Found | RESVP</title>
+  <style>
+    @font-face {
+      font-family: Anton;
+      src: url("/assets/fonts/Anton-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: Inter;
+      src: url("/assets/fonts/InterVariable.woff2") format("woff2");
+      font-weight: 100 900;
+      font-display: swap;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      place-items: center;
+      margin: 0;
+      padding: 2rem 1.25rem;
+      background: #000;
+      color: #fff;
+      font-family: Inter, system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 32rem;
+      text-align: center;
+    }
+
+    .wordmark,
+    h1 {
+      font-family: Anton, "Arial Narrow", sans-serif;
+      font-weight: 400;
+    }
+
+    .wordmark {
+      margin: 0 0 1.5rem;
+      font-size: 1.5rem;
+      letter-spacing: 0.06em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(4.5rem, 16vw, 8rem);
+      line-height: 1;
+    }
+
+    .message {
+      margin: 1rem 0 1.75rem;
+      line-height: 1.5;
+    }
+
+    a {
+      display: inline-flex;
+      min-width: 44px;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      background: #450a12;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="wordmark">RESVP</p>
+    <h1>404</h1>
+    <p class="message">This page could not be found.</p>
+    <a href="/">Back to home</a>
+  </main>
+</body>
+</html>
