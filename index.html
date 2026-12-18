@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#000000">
   <title>RESVP – Discover Music Nearby | Social Music App</title>
   <link rel="canonical" href="https://getresvp.app/">
-  <link rel="stylesheet" href="style.css?v=3f2db65ce15e">
+  <link rel="stylesheet" href="homepage.88e383651035.css">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -68,7 +68,7 @@
             <span class="hero__title-secondary"><span>DISCOVER YOUR</span> <span>CITY’S SOUND.</span></span>
           </h1>
           <div class="hero__support">
-            <p class="hero__subhead">SEE WHAT YOUR CITY IS LISTENING TO AND SHARE THE SONGS THAT MOVE YOU.</p>
+            <p class="hero__subhead">Discover music nearby and around the world. Share the songs that move you.</p>
             <a class="app-store-badge" href="https://apps.apple.com/de/app/resvp-your-citys-sound/id6792691676" aria-label="Download RESVP on the App Store">
               <img src="assets/download-on-app-store.svg" alt="Download on the App Store" width="120" height="40">
             </a>
@@ -86,6 +86,72 @@
         </figure>
       </div>
     </section>
+
+    <section class="discovery local-discovery" aria-labelledby="local-title">
+      <div class="discovery-copy">
+        <h2 id="local-title"><span>WHAT'S PLAYING</span><br><span>AROUND YOU?</span></h2>
+        <p>Discover songs shared by people nearby. From familiar favorites to tracks you might never have found.</p>
+      </div>
+      <figure class="discovery-phone local-phone" data-local-preview>
+        <div class="discovery-display"></div>
+        <noscript>
+          <img class="discovery-screen" src="assets/local-live-feed.webp" width="852" height="1846" loading="lazy" alt="The RESVP Live Feed showing songs people have shared nearby.">
+          <img class="discovery-frame" src="assets/iphone-frame.png" width="962" height="1978" loading="lazy" alt="">
+        </noscript>
+      </figure>
+    </section>
+
+    <section class="discovery global-discovery" aria-labelledby="global-title">
+      <header class="global-intro">
+        <h2 id="global-title">EVERY CITY<br>HAS A SOUND.</h2>
+        <div class="discovery-copy">
+          <p>Explore an interactive music map and discover what people are sharing in cities around the world.</p>
+        </div>
+      </header>
+
+      <div class="city-journey" data-city-journey>
+        <div class="city-stage">
+          <div class="city-editorial">
+            <div class="city-progress" aria-hidden="true">01 / 03</div>
+            <div class="city-names headline-reel" aria-hidden="true">
+              <span class="reel-line city-name is-active" data-city-name="amsterdam">AMSTERDAM</span>
+              <span class="reel-line city-name" data-city-name="berlin">BERLIN</span>
+              <span class="reel-line city-name" data-city-name="london">LONDON</span>
+            </div>
+            <nav class="city-nav" aria-label="Choose a city">
+              <a href="#city-amsterdam" data-city-link="amsterdam" aria-current="location">Amsterdam</a>
+              <a href="#city-berlin" data-city-link="berlin">Berlin</a>
+              <a href="#city-london" data-city-link="london">London</a>
+              <span class="city-underline" aria-hidden="true"></span>
+            </nav>
+          </div>
+          <figure class="city-figure">
+            <div class="discovery-phone city-phone">
+              <div class="discovery-display"></div>
+              <noscript>
+                <img class="discovery-screen" src="assets/global-map-amsterdam.webp" width="852" height="1846" loading="lazy" alt="Amsterdam in the RESVP Live Map, with illustrative pins.">
+                <img class="discovery-frame" src="assets/iphone-frame.png" width="962" height="1978" loading="lazy" alt="">
+              </noscript>
+            </div>
+            <figcaption>App preview &middot; Sample data</figcaption>
+          </figure>
+        </div>
+        <ol class="city-steps" aria-label="City previews">
+          <li id="city-amsterdam" data-city-step="amsterdam">
+            <h3>Amsterdam</h3>
+            <a href="assets/global-map-amsterdam.webp">View the Amsterdam app preview</a>
+          </li>
+          <li id="city-berlin" data-city-step="berlin">
+            <h3>Berlin</h3>
+            <a href="assets/global-map-berlin.webp">View the Berlin app preview</a>
+          </li>
+          <li id="city-london" data-city-step="london">
+            <h3>London</h3>
+            <a href="assets/global-map-london.webp">View the London app preview</a>
+          </li>
+        </ol>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -98,5 +164,6 @@
     </nav>
     <p>&copy; 2026 RESVP. All rights reserved.</p>
   </footer>
+  <script src="assets/discovery.acdfeafaa3e3.js" defer></script>
 </body>
 </html>
